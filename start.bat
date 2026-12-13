@@ -1,0 +1,6 @@
+@echo off
+title Sonora Music Server
+echo Starting Sonora Music at http://127.0.0.1:8765 ...
+start "" "http://127.0.0.1:8765"
+python "%~dp0server.py" 8765
+pause
